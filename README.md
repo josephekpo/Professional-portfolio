@@ -1,38 +1,42 @@
 Joseph Ekpo
 
-Business Development Professional | Sales | Marketing | Technology Enthusiast
+Business Development | B2B Sales | Market Research | Customer Acquisition
 
 Welcome to my professional portfolio!
 
-I am a Business Development Professional with experience in business growth, sales, customer relationship management, marketing and client engagement.
+I am a Business Development professional with experience in business growth, customer relationship management, market research, lead generation, and B2B sales.
 
-I currently work with Actolog Solutions Limited, where I contribute to business development activities, prospect identification, client engagement and promoting business solutions.
+I am passionate about helping organisations identify opportunities, build strategic relationships, acquire customers, and achieve sustainable business growth.
 
-Professional Skills
+Core Skills
 
 - Business Development
-- Sales and Lead Generation
+- B2B Sales and Marketing
+- Lead Generation
+- Market Research
 - Customer Relationship Management
-- Marketing and Prospecting
-- Business Communication
-- Client Relationship Management
+- Strategic Partnerships
+- LinkedIn Prospecting
+- Sales Pipeline Management
 
-Career Interests
+Tools
 
-- International Remote Opportunities
-- Technology and Digital Business
-- Sales Development
-- Business Development
-- Customer Success
-- Partnerships and Account Management
+- LinkedIn
+- HubSpot CRM
+- Microsoft Excel
+- Google Workspace
+- GitHub
 
-My Learning Journey
+Portfolio Projects
 
-I am developing my digital and technical knowledge through platforms such as GitHub, while exploring opportunities to combine business development expertise with technology.
+1. Business Development Strategy
+2. Case Study Analysis
+3. B2B Market Research and Customer Acquisition
+
+Career Objective
+
+I am actively exploring international opportunities, particularly remote roles in business development, sales, customer success, and growth.
 
 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/joseph-ekpo
-- Location: Lagos, Nigeria
-
-Thank you for visiting my portfolio!
+- LinkedIn: https://www.linkedin.com/in/joseph-ekpo/
